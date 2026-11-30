@@ -1,5 +1,5 @@
 {
-  "version": "2026.10.30",
+  "version": "2026.11.30",
   "items": [
     {
       "id": "actionlint",
@@ -800,8 +800,8 @@
       "source": {
         "type": "npm",
         "name": "@playwright/mcp",
-        "version": "0.0.83",
-        "integrity": "sha512-oNcl+Ae2/IAjhfPeP46BfIkSakfmprY+aOtkv5MjrQ4lPav4/yNtPhL0iq8SlIM90oApWgBDUxaNKvktazUKOg=="
+        "version": "0.0.85",
+        "integrity": "sha512-bSfECMbLXhJdWkGhLzNMxTZuazG+9IDJ679gflji3yyD94e7ARnGdqmJmG6lTPB+gYX+OiFLmX5myBl62+wZEw=="
       },
       "platforms": [
         "darwin",
@@ -829,7 +829,7 @@
                     "command": "npx",
                     "args": [
                       "-y",
-                      "@playwright/mcp@0.0.83",
+                      "@playwright/mcp@0.0.85",
                       "--isolated"
                     ]
                   }
@@ -839,15 +839,8 @@
           }
         ]
       },
-      "reviews": [
-        {
-          "by": "hafizhrf",
-          "date": "2026-10-30",
-          "ref": "0.0.83",
-          "notes": "The 0.0.83 tarball's sha512 matches the pin and the registry, published with npm provenance. Read package.json, cli.js, index.js, README and LICENSE (Apache-2.0); dependencies are exact Playwright versions with no install scripts; no telemetry. Uses the system Chrome; browser_run_code_unsafe is on by default. docs/catalog-reviews/2026-10-30.md"
-        }
-      ],
-      "notes": "Pinned to an exact version, unlike the playwright plugin, which runs @playwright/mcp@latest. Claude Code asks before using servers from a project's .mcp.json. Needs Google Chrome (or run npx @playwright/mcp@0.0.83 install-browser chrome) and a display.",
+      "reviews": [],
+      "notes": "Pinned to an exact version, unlike the playwright plugin, which runs @playwright/mcp@latest. Claude Code asks before using servers from a project's .mcp.json. Needs Google Chrome (or run npx @playwright/mcp@0.0.85 install-browser chrome) and a display.",
       "i18n": {
         "id": {
           "name": "Browser Playwright (MCP, di-pin)",
@@ -859,7 +852,7 @@
             "Memiliki tool yang menjalankan JavaScript apa pun di komputer Anda (browser_run_code_unsafe); Claude Code bertanya sebelum setiap pemakaian kecuali Anda mengizinkannya",
             "Memulai setiap session dengan profil browser baru (--isolated): tidak ada cookie atau login yang disimpan"
           ],
-          "notes": "Di-pin ke versi yang pasti, tidak seperti plugin playwright yang menjalankan @playwright/mcp@latest. Claude Code bertanya sebelum memakai server dari .mcp.json milik proyek. Membutuhkan Google Chrome (atau jalankan npx @playwright/mcp@0.0.83 install-browser chrome) dan layar."
+          "notes": "Di-pin ke versi yang pasti, tidak seperti plugin playwright yang menjalankan @playwright/mcp@latest. Claude Code bertanya sebelum memakai server dari .mcp.json milik proyek. Membutuhkan Google Chrome (atau jalankan npx @playwright/mcp@0.0.85 install-browser chrome) dan layar."
         }
       }
     },
